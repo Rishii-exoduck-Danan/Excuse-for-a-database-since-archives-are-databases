@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Release Archive – Threebraincells production</title>
+<meta name="description" content="An archive of idiots who make unfunny videos with flashing lights">
+<link rel="icon" href="https://the3bcpro.wordpress.com/wp-content/uploads/2026/09/screenshot-2026-09-22-194202.png?w=50">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a href="index.html"><img class="logo" src="https://the3bcpro.wordpress.com/wp-content/uploads/2026/09/screenshot-2026-09-22-194202.png" alt="Threebraincells production"></a>
+  <div class="site-id">
+    <a class="site-title" href="index.html">Threebraincells production</a>
+    <p>An archive of idiots who make unfunny videos with flashing lights</p>
+  </div>
+  <nav aria-label="Main">
+<a class="home" href="index.html">Home</a>
+<div class="drop here"><button type="button" aria-expanded="false" aria-controls="sub-releases">Release Archive <span aria-hidden="true">▾</span></button><div class="sub" id="sub-releases"><ul><li><a href="releases.html">All releases</a></li><li><a href="releases.html#gameplay">Gameplay</a></li><li><a href="releases.html#random-things">Random Things</a></li><li><a href="releases.html#editing-experiments">Editing Experiments</a></li><li><a href="releases.html#other">Other</a></li></ul></div></div>
+<div class="drop"><button type="button" aria-expanded="false" aria-controls="sub-about">A silent love letter and about for this site: <span aria-hidden="true">▾</span></button><div class="sub" id="sub-about"><ul><li><a href="about.html">Read the letter</a></li><li><a href="about.html#contact">Wanna hire us?</a></li></ul></div></div>
+<div class="drop"><button type="button" aria-expanded="false" aria-controls="sub-menu">Menu <span aria-hidden="true">▾</span></button><div class="sub" id="sub-menu"><ul><li><a href="https://www.youtube.com/@threebraincellsproduction">Channel Link</a></li><li><a href="https://discord.gg/xQYJmuK4f">Discord Server</a></li></ul><p>Don’t actually join the Discord, the Owner will kill me</p></div></div>
+</nav>
+</header>
+<main>
+<h1>Release Archive</h1>
+<p>The catalogue of Threebraincells production videos.</p>
+<div class="filters">
+<label class="search">Search titles
+<input type="search" id="release-search" placeholder="video title"></label>
+<label class="search">Category
+<select id="release-category"><option value="">All categories</option></select></label>
+<label class="search">Order
+<select id="release-order"><option value="new">Newest first</option><option value="old">Oldest first</option></select></label>
+</div>
+<p id="release-status" aria-live="polite"></p>
+<div class="table-wrap"><table>
+<thead><tr><th>No.</th><th>Date</th><th>Title</th><th>Category</th></tr></thead>
+<tbody id="releases"></tbody>
+</table></div>
+</main>
+<footer id="contact">
+  <h2>Wanna hire us?</h2>
+  <p>Created by whimsical dummies like us.<br>Contact us through here:<br>
+  <a href="mailto:threebraincellsproductions@gmail.com">threebraincellsproductions@gmail.com</a></p>
+  <ul><li>September 18, 2026</li></ul>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="nav.js"></script>
+</body>
+</html>
